@@ -154,6 +154,3 @@ GitHub: https://github.com/owenjh0620/Scratch_Assay_Area_Calculator
 
 ---
 
-## License
-
-MIT License — see `LICENSE` for details.
