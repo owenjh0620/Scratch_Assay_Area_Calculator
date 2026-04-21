@@ -14,23 +14,6 @@ The scratch assay (wound healing assay) is a standard technique in cell biology 
 
 ---
 
-## Repository Structure
-
-```
-Scratch_Assay_Area_Calculator/
-│
-├── Easy_area_Calculation.ipynb       # Main inference notebook (start here)
-├── Mask_R-CNN_v2.ipynb               # Model training notebook
-│
-├── R_CNN-Model_v2/
-│   └── model_output/
-│       └── model_final.pth           # Trained model weights (see Download below)
-│
-└── README.md
-```
-
----
-
 ## Quick Start
 
 ### Prerequisites
@@ -42,7 +25,7 @@ Scratch_Assay_Area_Calculator/
 
 The trained weights file (`model_final.pth`, ~330 MB) exceeds GitHub's upload limit and is hosted separately. Download it and place it in your Google Drive at the path shown in Section 1c of the notebook.
 
-> **Download:** *(add your Google Drive / Hugging Face / Release link here)*
+> **Download:** *(release: Final_Weights_V2)*
 
 ### 2. Open the inference notebook
 
