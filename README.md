@@ -136,4 +136,5 @@ GitHub: https://github.com/owenjh0620/Scratch_Assay_Area_Calculator
 ```
 
 ---
-
+## Gradio Link
+https://f3828936d2cd41785e.gradio.live/
